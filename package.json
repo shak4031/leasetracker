@@ -1,0 +1,11 @@
+{
+  "name": "lease-tracker-monorepo",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "services/*"
+  ],
+  "scripts": {
+    "test:core": "npm --workspace packages/core run test"
+  }
+}

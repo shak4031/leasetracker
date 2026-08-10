@@ -1,0 +1,105 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run golden tests",
+			"type": "shell",
+			"command": "cmd /c \"cd /d C:/Users/ashak/OneDrive/Documents/LeaseTracker/packages/core && npx vitest run\"",
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Run golden tests (no profile)",
+			"type": "shell",
+			"command": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"Set-Location 'C:/Users/ashak/OneDrive/Documents/LeaseTracker/packages/core'; npx vitest run\"",
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Run vitest directly",
+			"type": "shell",
+			"command": "node",
+			"args": [
+				"C:/Users/ashak/OneDrive/Documents/LeaseTracker/node_modules/vitest/vitest.mjs",
+				"run"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Run vitest directly",
+			"type": "shell",
+			"command": "node",
+			"args": [
+				"C:/Users/ashak/OneDrive/Documents/LeaseTracker/node_modules/vitest/vitest.mjs",
+				"run"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Run vitest directly",
+			"type": "shell",
+			"command": "node",
+			"args": [
+				"C:/Users/ashak/OneDrive/Documents/LeaseTracker/node_modules/vitest/vitest.mjs",
+				"run"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Run vitest directly",
+			"type": "shell",
+			"command": "node",
+			"args": [
+				"C:/Users/ashak/OneDrive/Documents/LeaseTracker/node_modules/vitest/vitest.mjs",
+				"run"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Run vitest directly",
+			"type": "shell",
+			"command": "node",
+			"args": [
+				"C:/Users/ashak/OneDrive/Documents/LeaseTracker/node_modules/vitest/vitest.mjs",
+				"run"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Run vitest directly",
+			"type": "shell",
+			"command": "node",
+			"args": [
+				"C:/Users/ashak/OneDrive/Documents/LeaseTracker/node_modules/vitest/vitest.mjs",
+				"run"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Run Python solver tests",
+			"type": "shell",
+			"command": "python",
+			"args": [
+				"C:/Users/ashak/OneDrive/Documents/LeaseTracker/services/solver/test_solver.py"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Run Python solver tests (direct)",
+			"type": "shell",
+			"command": "C:/Users/ashak/AppData/Local/Programs/Python/Python314/python.exe",
+			"args": [
+				"C:/Users/ashak/OneDrive/Documents/LeaseTracker/services/solver/test_solver.py"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		}
+	]
+}
