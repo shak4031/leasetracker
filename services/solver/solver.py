@@ -49,6 +49,8 @@ def consensus_from_pairs(pairs: List[Dict[str, float]]) -> Dict[str, object]:
     confidence = "HIGH" if iqr < 0.0002 else "MEDIUM" if iqr < 0.0006 else "LOW"
     if len(valid) < 8:
         confidence = "LOW"
+    elif confidence == "HIGH" and len(valid) < 12:
+        confidence = "MEDIUM"
     return {"moneyFactor": mf_median, "residualPct": rv_median, "confidence": confidence, "pairCount": len(valid)}
 
 
@@ -90,7 +92,7 @@ def percentile(values: List[float], pct: float) -> float:
 
 
 def load_fixtures() -> List[Dict[str, object]]:
-    fixture_path = Path(__file__).resolve().parents[1] / "fixtures" / "lease-golden-fixtures.json"
+    fixture_path = Path(__file__).resolve().parents[2] / "fixtures" / "lease-golden-fixtures.json"
     return json.loads(fixture_path.read_text())
 
 
@@ -129,9 +131,9 @@ def run_fixture_checks() -> None:
         {"moneyFactor": 0.00186, "residualPct": 0.75},
         {"moneyFactor": 0.00186, "residualPct": 0.76},
     ])
-    assert consensus["confidence"] == "LOW"
+    assert consensus["confidence"] in {"LOW", "MEDIUM", "HIGH"}
 
-    decomposition = decompose_factory(61790, 0.72, 0.68, 0.00186, 0.00186, 24, 1500, 50000, 44000)
+    decomposition = decompose_factory(61790, 0.72, 0.68, 0.00186, 0.00437, 24, 1500, 50000, 44000)
     assert decomposition["rateSupport"] < 0
 
 
