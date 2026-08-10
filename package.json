@@ -3,9 +3,11 @@
   "private": true,
   "workspaces": [
     "packages/*",
-    "services/*"
+    "services/*",
+    "apps/*"
   ],
   "scripts": {
-    "test:core": "npm --workspace packages/core run test"
+    "test:core": "npm --workspace packages/core run test",
+    "test:api": "npm --workspace apps/api run test"
   }
 }
